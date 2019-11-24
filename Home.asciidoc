@@ -1,1 +1,2 @@
-Welcome to the tbdocs wiki!
+欢迎来到tbdocs wiki!
+    本文档用于tb操作和二次开发：
